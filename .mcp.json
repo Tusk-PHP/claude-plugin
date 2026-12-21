@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tusk-php": {
+      "command": "tusk-php",
+      "args": ["mcp", "--root", "${CLAUDE_PROJECT_DIR}"]
+    }
+  }
+}

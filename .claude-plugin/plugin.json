@@ -1,0 +1,10 @@
+{
+  "name": "tusk-php",
+  "version": "0.22.0",
+  "description": "PHP intelligence for Claude from Tusk PHP: symbols, references, diagnostics, DI bindings, live database schema, and Laravel/Symfony routes and models, through both an MCP server and the language server.",
+  "author": { "name": "Open Southeners", "url": "https://github.com/Tusk-PHP" },
+  "homepage": "https://github.com/Tusk-PHP/lsp/blob/main/docs/ai-agents.md",
+  "repository": "https://github.com/Tusk-PHP/claude-plugin",
+  "license": "MIT",
+  "keywords": ["php", "laravel", "symfony", "wordpress", "drupal", "lsp", "mcp", "database-schema"]
+}

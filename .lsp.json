@@ -1,0 +1,16 @@
+{
+  "tusk-php": {
+    "command": "tusk-php",
+    "args": ["--transport", "stdio"],
+    "extensionToLanguage": {
+      ".php": "php",
+      ".phtml": "php",
+      ".module": "php",
+      ".install": "php",
+      ".theme": "php",
+      ".inc": "php",
+      ".profile": "php",
+      ".engine": "php"
+    }
+  }
+}
