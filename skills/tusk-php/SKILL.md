@@ -27,4 +27,4 @@ Framework and database tools appear only when that framework is detected or the 
 - Ranges in results are zero-based, and `character` counts UTF-8 bytes, not characters.
 - The index follows the files on disk on every call, so there's no need to call `tusk_reindex` after editing a file. Use it only if answers look stale.
 - Some paths are off limits to the tools (by default `.env`, `vendor` and `storage`, set by `ai.denyPaths` and `ai.allowedRoots` in `.tusk-php.json`). An error naming a denied path is the project's choice: don't work around it.
-- If the tools are missing, the `tusk-php` binary is probably not installed or not on `PATH`: point the user to https://github.com/Tusk-PHP/lsp/blob/main/docs/installation.md.
+- If the tools are missing, the `tusk-php` binary is probably not installed or not on `PATH`: suggest `brew install tusk-php/tap/tusk-php` on macOS and Linux or `winget install OpenSoutheners.TuskPHP` on Windows (other ways: https://github.com/Tusk-PHP/lsp/blob/main/docs/installation.md), then restarting Claude Code.

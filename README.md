@@ -10,11 +10,21 @@ It adds three things:
 
 ## Requirements
 
-The `tusk-php` binary on your `PATH`. Follow [Installation](https://github.com/Tusk-PHP/lsp/blob/main/docs/installation.md) for macOS, Linux, Windows or Nix; check with:
+The `tusk-php` binary on your `PATH`.
+
+macOS and Linux, with [Homebrew](https://brew.sh):
 
 ```bash
-tusk-php -version
+brew install tusk-php/tap/tusk-php
 ```
+
+Windows, with winget:
+
+```powershell
+winget install OpenSoutheners.TuskPHP
+```
+
+Nix and installing without a package manager are in [Installation](https://github.com/Tusk-PHP/lsp/blob/main/docs/installation.md). Check it's found with `tusk-php -version`.
 
 ## Install
 
